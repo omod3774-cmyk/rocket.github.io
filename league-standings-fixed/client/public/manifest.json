@@ -1,0 +1,62 @@
+{
+  "name": "AL duo - ترتيب الدوري",
+  "short_name": "AL duo",
+  "description": "تطبيق إدارة ترتيب دوري Rocket League مع نظام جولات ذكي وإدارة رتب",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0a0e27",
+  "background_color": "#0a0e27",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0e27' width='192' height='192'/><text x='96' y='120' font-size='100' font-weight='bold' text-anchor='middle' fill='%23fff'>🏆</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230a0e27' width='512' height='512'/><text x='256' y='350' font-size='280' font-weight='bold' text-anchor='middle' fill='%23fff'>🏆</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["sports", "productivity"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230a0e27' width='540' height='720'/><text x='270' y='360' font-size='120' font-weight='bold' text-anchor='middle' fill='%23fff'>AL duo 🏆</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "ترتيب الدوري",
+      "short_name": "الترتيب",
+      "description": "عرض ترتيب اللاعبين الحالي",
+      "url": "/?shortcut=standings",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%230a0e27' width='96' height='96'/><text x='48' y='65' font-size='50' font-weight='bold' text-anchor='middle' fill='%23fff'>🏆</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "قائمة اللاعبين",
+      "short_name": "اللاعبين",
+      "description": "عرض قائمة اللاعبين والرتب",
+      "url": "/players",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%230a0e27' width='96' height='96'/><text x='48' y='65' font-size='50' font-weight='bold' text-anchor='middle' fill='%23fff'>🎮</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
